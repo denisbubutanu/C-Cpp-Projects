@@ -1,0 +1,45 @@
+# Compiled executables and binaries
+
+*.exe
+
+*.out
+
+*.app
+
+*.dll
+
+*.so
+
+*.dylib
+
+
+
+# Object files and static libraries
+
+*.o
+
+*.obj
+
+*.a
+
+*.lib
+
+
+
+# Common build & IDE folders
+
+build/
+
+out/
+
+bin/
+
+.vs/
+
+.vscode/*
+
+!.vscode/tasks.json
+
+!.vscode/launch.json
+
+!.vscode/settings.json
